@@ -27,11 +27,12 @@ PRODUCT_PACKAGES += \
     SystemUI
 
 # Allowlist for system packages included in handheld_system_ext.mk
-PRODUCT_PACKAGES += preinstalled_packages_handheld_system_ext.xml
+PRODUCT_PACKAGES += preinstalled-packages-handheld-system-ext.xml
 
 #  telephony packages
 PRODUCT_PACKAGES += \
-    CarrierConfig
+    CarrierConfig \
+    preinstalled-packages-gsi-system-ext.xml \
 
 # Add all of the packages used to support older/upgrading devices
 # These can be removed as we drop support for the older API levels
